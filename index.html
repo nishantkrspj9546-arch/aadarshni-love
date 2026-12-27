@@ -114,6 +114,43 @@ button:hover {
   to { box-shadow: 0 0 40px #ff75ba; }
 }
 
+.love-letter {
+  max-width: 420px;
+  margin: 45px auto;
+  padding: 30px 22px;
+  background: linear-gradient(145deg,#fff0f7,#ffd1e8);
+  color: #9c1458;
+  border-radius: 20px;
+  box-shadow: 0 15px 45px #ff168c55;
+  transform-style: preserve-3d;
+  transition: transform 0.7s;
+}
+
+.love-letter:hover {
+  transform: rotateY(5deg) rotateX(5deg) translateY(-8px);
+}
+
+.love-letter h2 {
+  margin-bottom: 18px;
+}
+
+.love-letter p {
+  color: #8b2455;
+  font-size: 17px;
+}
+
+#letterText {
+  display: none;
+  margin-top: 20px;
+  animation: appear 1.5s ease;
+}
+
+.letter-btn {
+  background: #d92378;
+  color: white;
+  border: none;
+}
+
 </style>
 </head>
 
@@ -156,6 +193,28 @@ button:hover {
   Every little word reminds me how special you are. ❤️
 </p>
 
+<div class="love-letter">
+  <div style="font-size:45px">💌</div>
+  <h2>A Letter For You</h2>
+  <p>Someone has written something special...</p>
+
+  <button class="letter-btn" onclick="openLetter()">
+    Open My Letter ❤️
+  </button>
+
+  <div id="letterText">
+    <h2>Dear Aadarshni,</h2>
+    <p>
+      You are not just a beautiful person,
+      you are a beautiful feeling.
+      Your smile makes everything better.
+      I hope you always stay happy.
+      You deserve all the love in this world. ❤️
+    </p>
+    <h2>With Love ❤️</h2>
+  </div>
+</div>
+
 </div>
 
 <script>
@@ -175,6 +234,11 @@ function createHeart() {
 }
 
 setInterval(createHeart, 700);
+  
+function openLetter() {
+  document.getElementById("letterText").style.display = "block";
+}
+
 </script>
 
 </body>
