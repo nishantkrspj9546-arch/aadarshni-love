@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>For Aadarshni ❤️</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -22,7 +23,7 @@ html {
 body {
     font-family: 'Poppins', sans-serif;
     color: white;
-    background: linear-gradient(135deg, #19051f, #551044, #a51d67);
+    background: linear-gradient(135deg, #16051e, #4d103f, #971957);
     overflow-x: hidden;
 }
 
@@ -31,8 +32,8 @@ body::before {
     position: fixed;
     inset: 0;
     background:
-      radial-gradient(circle at 20% 20%, #ff4fa322, transparent 35%),
-      radial-gradient(circle at 80% 70%, #ffb6d922, transparent 35%);
+      radial-gradient(circle at 15% 20%, #ff4fa333, transparent 35%),
+      radial-gradient(circle at 85% 75%, #ffb6d922, transparent 35%);
     pointer-events: none;
     z-index: -1;
 }
@@ -61,7 +62,7 @@ section {
 }
 
 h1 {
-    font-size: clamp(42px, 8vw, 75px);
+    font-size: clamp(45px, 9vw, 80px);
     margin: 20px 0;
     font-family: 'Great Vibes', cursive;
     color: #ffb5d6;
@@ -69,7 +70,7 @@ h1 {
 }
 
 h2 {
-    font-size: clamp(30px, 6vw, 48px);
+    font-size: clamp(32px, 6vw, 50px);
     font-family: 'Great Vibes', cursive;
     color: #ffc3df;
     margin-bottom: 20px;
@@ -82,7 +83,7 @@ p {
 
 .btn {
     display: inline-block;
-    border: none;
+    border: 1px solid #ffffff30;
     padding: 15px 30px;
     margin: 25px 8px 0;
     border-radius: 40px;
@@ -96,24 +97,8 @@ p {
 }
 
 .btn:hover {
-    transform: translateY(-5px) scale(1.04);
+    transform: translateY(-5px) scale(1.05);
     box-shadow: 0 0 35px #ff398b;
-}
-
-.heart {
-    position: fixed;
-    bottom: -30px;
-    color: #ff80b7;
-    pointer-events: none;
-    animation: floatUp linear forwards;
-    z-index: 10;
-}
-
-@keyframes floatUp {
-    to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
 }
 
 .glow {
@@ -125,26 +110,25 @@ p {
     to { text-shadow: 0 0 35px #ff8dc5, 0 0 60px #ff4b9c; }
 }
 
-.photo-frame {
-    width: min(310px, 85vw);
-    padding: 10px;
-    margin: 35px auto;
-    border-radius: 25px;
-    background: linear-gradient(135deg, #ffb3d7, #a62cff, #ff4b9c);
-    box-shadow: 0 0 40px #ff4b9c66;
-    animation: photoFloat 4s ease-in-out infinite;
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    color: #ff80b7;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 20;
 }
 
-.photo-frame img {
-    display: block;
-    width: 100%;
-    border-radius: 18px;
-    object-fit: cover;
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
 }
 
-@keyframes photoFloat {
-    50% { transform: translateY(-12px); }
-}
+/* GLASS CARD */
 
 .card {
     background: #ffffff12;
@@ -154,6 +138,40 @@ p {
     backdrop-filter: blur(15px);
     box-shadow: 0 15px 50px #00000025;
 }
+
+/* 3D LOVE PARTICLE PORTRAIT */
+
+.particle-portrait {
+    width: min(540px, 95vw);
+    margin: 35px auto;
+    padding: 15px;
+    position: relative;
+    perspective: 1000px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff4b9c33, #ffffff0a);
+    border: 1px solid #ffb5d655;
+    box-shadow: 0 0 45px #ff4b9c44;
+    backdrop-filter: blur(12px);
+    transition: .3s;
+}
+
+#portraitCanvas {
+    width: 100%;
+    height: 430px;
+    display: block;
+    border-radius: 20px;
+}
+
+.portrait-caption {
+    text-align: center;
+    padding: 12px 0 5px;
+    color: #ffc3df;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 12px #ff4b9c;
+}
+
+/* LETTER */
 
 .hidden {
     display: none;
@@ -170,9 +188,17 @@ p {
 }
 
 @keyframes appear {
-    from { opacity: 0; transform: translateY(25px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
+
+/* FINAL SURPRISE */
 
 #finalSurprise {
     display: none;
@@ -198,13 +224,29 @@ footer {
     font-size: 13px;
 }
 
+/* MOBILE */
+
 @media(max-width:600px) {
     section {
         padding: 65px 18px;
     }
+
     .card {
         padding: 28px 18px;
     }
+
+    #portraitCanvas {
+        height: 340px;
+    }
+
+    .particle-portrait {
+        padding: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .glow, .big-heart { animation: none; }
 }
 </style>
 </head>
@@ -212,9 +254,14 @@ footer {
 <body>
 
 <!-- WELCOME SECTION -->
+
 <section id="home">
     <div class="container">
-        <div class="small-title">A little world made for you</div>
+
+        <div class="small-title">
+            A little world made for you
+        </div>
+
         <h1 class="glow">Hey Aadarshni ❤️</h1>
 
         <p>
@@ -225,19 +272,30 @@ footer {
         <button class="btn" onclick="goTo('memories')">
             Open Your Surprise 💝
         </button>
+
     </div>
 </section>
 
-<!-- PHOTO SECTION -->
+
+<!-- 3D PHOTO SECTION -->
+
 <section id="memories">
     <div class="container">
-        <div class="small-title">My favourite person</div>
+
+        <div class="small-title">
+            My favourite person
+        </div>
+
         <h2>You Are Special ✨</h2>
 
-        <div class="photo-frame">
-            <img src="aadarshni-wordart.png"
-                 alt="A special picture for Aadarshni"
-                 onerror="this.style.display='none';">
+        <div class="particle-portrait">
+
+            <canvas id="portraitCanvas"></canvas>
+
+            <div class="portrait-caption">
+                Made of a thousand little loves ❤️
+            </div>
+
         </div>
 
         <p>
@@ -248,19 +306,27 @@ footer {
         <button class="btn" onclick="goTo('letterSection')">
             Read My Letter 💌
         </button>
+
     </div>
 </section>
 
+
 <!-- LOVE LETTER SECTION -->
+
 <section id="letterSection">
     <div class="container">
-        <div class="small-title">From my heart to yours</div>
+
+        <div class="small-title">
+            From my heart to yours
+        </div>
+
         <h2>A Letter For You 💗</h2>
 
         <div class="card">
+
             <p>
-                I have something to tell you, something that
-                words can never fully explain.
+                I have something to tell you,
+                something that words can never fully explain.
             </p>
 
             <button class="btn" onclick="openLetter()">
@@ -268,6 +334,7 @@ footer {
             </button>
 
             <div id="letter" class="hidden">
+
                 <p>Dear Aadarshni, ❤️</p>
 
                 <p>
@@ -292,23 +359,36 @@ footer {
                 </p>
 
                 <p>With lots of love, ❤️</p>
-                <p><strong>Someone who cares about you.</strong></p>
+
+                <p>
+                    <strong>Someone who cares about you.</strong>
+                </p>
+
             </div>
+
         </div>
 
         <button class="btn" onclick="goTo('surpriseSection')">
             One Last Surprise 🎁
         </button>
+
     </div>
 </section>
 
+
 <!-- FINAL SURPRISE SECTION -->
+
 <section id="surpriseSection">
     <div class="container">
-        <div class="small-title">Just for you</div>
+
+        <div class="small-title">
+            Just for you
+        </div>
+
         <h2>One More Thing...</h2>
 
         <div class="card">
+
             <p>
                 There is something I want you to remember.
             </p>
@@ -318,6 +398,7 @@ footer {
             </button>
 
             <div id="finalSurprise">
+
                 <div class="big-heart">❤️</div>
 
                 <h1 class="glow">Aadarshni</h1>
@@ -331,39 +412,56 @@ footer {
                 <h2 style="margin-top:25px;">
                     You Are Truly Special! 💖
                 </h2>
+
             </div>
+
         </div>
+
     </div>
 </section>
+
 
 <footer>
     Made with ❤️ just for Aadarshni
 </footer>
 
+
 <script>
+
+/* PAGE NAVIGATION */
+
 function goTo(id) {
     document.getElementById(id).scrollIntoView({
         behavior: "smooth"
     });
 }
 
+
+/* LOVE LETTER */
+
 function openLetter() {
-    const letter = document.getElementById("letter");
-    letter.classList.remove("hidden");
+    document.getElementById("letter").classList.remove("hidden");
 }
 
-function showFinalSurprise() {
-    const surprise = document.getElementById("finalSurprise");
-    surprise.style.display = "block";
 
-    for (let i = 0; i < 25; i++) {
+/* FINAL SURPRISE */
+
+function showFinalSurprise() {
+    document.getElementById("finalSurprise").style.display = "block";
+
+    for (let i = 0; i < 30; i++) {
         setTimeout(createHeart, i * 100);
     }
 }
 
+
+/* FLOATING HEARTS */
+
 function createHeart() {
     const heart = document.createElement("div");
+
     heart.className = "heart";
+
     heart.innerHTML = ["❤️", "💕", "💗", "💖", "💘"][
         Math.floor(Math.random() * 5)
     ];
@@ -378,6 +476,228 @@ function createHeart() {
 }
 
 setInterval(createHeart, 650);
+
+
+/* 3D LOVE PARTICLE PORTRAIT */
+
+const canvas = document.getElementById("portraitCanvas");
+const ctx = canvas.getContext("2d");
+
+const portraitImage = new Image();
+portraitImage.src = "aadarshni-wordart.png";
+
+let particles = [];
+let mouseX = 0;
+let mouseY = 0;
+let rotationX = 0;
+let rotationY = 0;
+let portraitReady = false;
+
+function resizePortrait() {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    canvas.width = rect.width * dpr;
+    canvas.height = rect.height * dpr;
+}
+
+function createPortrait() {
+
+    const offscreen = document.createElement("canvas");
+    const octx = offscreen.getContext("2d");
+
+    const size = 300;
+
+    offscreen.width = size;
+    offscreen.height = size;
+
+    const scale = Math.min(
+        size / portraitImage.width,
+        size / portraitImage.height
+    );
+
+    const w = portraitImage.width * scale;
+    const h = portraitImage.height * scale;
+
+    octx.drawImage(
+        portraitImage,
+        (size - w) / 2,
+        (size - h) / 2,
+        w,
+        h
+    );
+
+    const pixels = octx.getImageData(
+        0, 0, size, size
+    ).data;
+
+    particles = [];
+
+    for (let y = 0; y < size; y += 3) {
+
+        for (let x = 0; x < size; x += 3) {
+
+            const index = (y * size + x) * 4;
+            const alpha = pixels[index + 3];
+
+            if (alpha > 80) {
+
+                const red = pixels[index];
+                const green = pixels[index + 1];
+                const blue = pixels[index + 2];
+
+                particles.push({
+
+                    x: x - size / 2,
+                    y: y - size / 2,
+                    z: Math.random() * 65 - 32,
+
+                    size: Math.random() * 1.8 + 1,
+
+                    color: `rgba(${red},${green},${blue},0.95)`,
+
+                    phase: Math.random() * Math.PI * 2
+
+                });
+
+            }
+
+        }
+
+    }
+
+    portraitReady = true;
+}
+
+portraitImage.onload = () => {
+    resizePortrait();
+    createPortrait();
+};
+
+portraitImage.onerror = () => {
+    console.error(
+        "Portrait image not found. Upload aadarshni-wordart.png"
+    );
+};
+
+window.addEventListener("resize", resizePortrait);
+
+
+/* MOUSE 3D MOVEMENT */
+
+canvas.addEventListener("mousemove", (e) => {
+
+    const rect = canvas.getBoundingClientRect();
+
+    mouseX = (e.clientX - rect.left) / rect.width - 0.5;
+    mouseY = (e.clientY - rect.top) / rect.height - 0.5;
+
+});
+
+canvas.addEventListener("mouseleave", () => {
+
+    mouseX = 0;
+    mouseY = 0;
+
+});
+
+
+/* TOUCH MOVEMENT FOR MOBILE */
+
+canvas.addEventListener("touchmove", (e) => {
+
+    const rect = canvas.getBoundingClientRect();
+    const touch = e.touches[0];
+
+    mouseX = (touch.clientX - rect.left) / rect.width - 0.5;
+    mouseY = (touch.clientY - rect.top) / rect.height - 0.5;
+
+}, { passive: true });
+
+canvas.addEventListener("touchend", () => {
+    mouseX = 0;
+    mouseY = 0;
+});
+
+
+/* PARTICLE ANIMATION */
+
+function animatePortrait(time) {
+
+    requestAnimationFrame(animatePortrait);
+
+    if (!portraitReady) return;
+
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    const width = canvas.width / dpr;
+    const height = canvas.height / dpr;
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    ctx.clearRect(0, 0, width, height);
+
+    rotationY += (mouseX * 0.55 - rotationY) * 0.04;
+    rotationX += (-mouseY * 0.4 - rotationX) * 0.04;
+
+    const centerX = width / 2;
+    const centerY = height / 2;
+
+    const scale = Math.min(width, height) / 330;
+
+    for (const p of particles) {
+
+        const float = Math.sin(
+            time * 0.0015 + p.phase
+        ) * 2;
+
+        const x = p.x;
+        const y = p.y + float;
+        const z = p.z;
+
+        const rotatedX =
+            x * Math.cos(rotationY) -
+            z * Math.sin(rotationY);
+
+        const rotatedZ =
+            x * Math.sin(rotationY) +
+            z * Math.cos(rotationY);
+
+        const finalY =
+            y * Math.cos(rotationX) -
+            rotatedZ * Math.sin(rotationX);
+
+        const depth = 400 / (400 + rotatedZ);
+
+        const px = centerX + rotatedX * scale * depth;
+        const py = centerY + finalY * scale * depth;
+
+        const particleSize = p.size * depth * scale;
+
+        ctx.beginPath();
+
+        ctx.arc(
+            px,
+            py,
+            Math.max(0.5, particleSize),
+            0,
+            Math.PI * 2
+        );
+
+        ctx.fillStyle = p.color;
+        ctx.shadowBlur = 7;
+        ctx.shadowColor = "#ff69b4";
+
+        ctx.fill();
+
+    }
+
+    ctx.shadowBlur = 0;
+
+}
+
+requestAnimationFrame(animatePortrait);
+
 </script>
 
 </body>
