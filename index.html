@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>For Aadarshni ❤️</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
@@ -21,8 +22,8 @@ html {
 
 body {
   font-family: 'Poppins', sans-serif;
-  color: white;
   background: #10000e;
+  color: white;
   overflow-x: hidden;
 }
 
@@ -38,12 +39,7 @@ section {
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 30px 18px;
-}
-
-#home {
-  background:
-    radial-gradient(circle at 50% 35%, #75143f 0%, #350b28 42%, #10000e 100%);
+  padding: 35px 20px;
   overflow: hidden;
 }
 
@@ -54,58 +50,72 @@ section {
   z-index: 2;
 }
 
-.heart {
-  font-size: 65px;
-  animation: heartbeat 1.4s infinite;
-  filter: drop-shadow(0 0 20px #ff4f9a);
-}
-
-@keyframes heartbeat {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.18); }
-}
-
 h1 {
-  font-size: clamp(36px, 8vw, 65px);
-  color: #ffb6d5;
-  text-shadow: 0 0 25px #ff2e88;
-  margin: 15px 0;
+  font-size: clamp(38px, 8vw, 70px);
+  color: #ffc0dc;
+  text-shadow: 0 0 25px #ff2789;
+}
+
+.heading {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(45px, 9vw, 75px);
+  color: #ffb8d6;
+  text-shadow: 0 0 22px #ff2d8b;
+  margin-bottom: 22px;
 }
 
 .subtitle {
+  color: #ffe0ed;
   font-size: 15px;
-  color: #ffd8e8;
-  line-height: 1.8;
-  margin: 15px auto 28px;
+  line-height: 2;
+  margin: 18px auto 30px;
 }
 
 .main-btn {
   border: none;
   border-radius: 50px;
   padding: 14px 30px;
-  background: linear-gradient(135deg, #ff3d91, #b51665);
+  background: linear-gradient(135deg, #ff4a9b, #ad155d);
   color: white;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
-  box-shadow: 0 0 25px #ff2384;
+  box-shadow: 0 0 25px rgba(255, 45, 139, .55);
   transition: .3s;
 }
 
 .main-btn:hover {
   transform: scale(1.06);
-  box-shadow: 0 0 35px #ff69a9;
+  box-shadow: 0 0 38px #ff4a9b;
+}
+
+.heart {
+  font-size: 70px;
+  display: inline-block;
+  filter: drop-shadow(0 0 20px #ff398e);
+  animation: heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+/* Welcome */
+
+#home {
+  background: radial-gradient(circle, #74113e, #350b29 50%, #10000e);
 }
 
 /* Floating hearts */
 
 .floating-heart {
   position: fixed;
-  bottom: -40px;
-  color: #ff76ad;
+  bottom: -50px;
+  z-index: 10;
   pointer-events: none;
-  z-index: 1;
   animation: floatUp linear forwards;
-  opacity: .75;
+  color: #ff78b2;
+  text-shadow: 0 0 15px #ff4c9c;
 }
 
 @keyframes floatUp {
@@ -115,102 +125,131 @@ h1 {
   }
 }
 
-/* Sections */
+/* Memories */
 
 #memories {
-  background: linear-gradient(150deg, #210019, #510b32, #180014);
+  background: linear-gradient(145deg, #190013, #560b34, #18000f);
 }
 
-.section-title {
-  font-family: 'Great Vibes', cursive;
-  font-size: clamp(42px, 8vw, 65px);
-  color: #ffb5d5;
-  margin-bottom: 18px;
-  text-shadow: 0 0 20px #ff3189;
-}
-
-.memory-card {
-  max-width: 600px;
+.glass-card {
+  max-width: 620px;
   margin: 25px auto;
-  padding: 28px 22px;
-  border: 1px solid rgba(255, 160, 200, .3);
+  padding: 30px 24px;
   border-radius: 25px;
+  border: 1px solid rgba(255, 175, 210, .3);
   background: rgba(255,255,255,.07);
-  box-shadow: 0 0 35px rgba(255, 40, 130, .13);
-  backdrop-filter: blur(12px);
-  line-height: 1.9;
-  color: #ffe1ee;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 0 35px rgba(255, 50, 140, .12);
+  color: #ffe5f0;
+  line-height: 2;
+}
+
+.glass-card p + p {
+  margin-top: 15px;
+}
+
+/* Portrait section */
+
+#portraitSection {
+  background: radial-gradient(circle, #4b0c2e, #15000f);
+  flex-direction: column;
+}
+
+.portrait-wrap {
+  width: min(85vw, 390px);
+  height: min(62vh, 490px);
+  min-height: 300px;
+  perspective: 1000px;
+  margin: 15px auto 25px;
+}
+
+.portrait-card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform .25s ease;
+}
+
+.portrait-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 20px;
+  filter: drop-shadow(0 0 25px rgba(255, 80, 160, .55));
+}
+
+.portrait-caption {
+  font-family: 'Great Vibes', cursive;
+  font-size: 38px;
+  color: #ffc1dc;
+  margin: 15px 0;
 }
 
 /* Love letter */
 
 #letterSection {
-  background: radial-gradient(circle, #4a0c30, #13000f);
+  background: linear-gradient(145deg, #180010, #570c35);
 }
 
 .letter {
   max-width: 650px;
-  padding: 35px 25px;
+  margin: auto;
+  padding: 32px 25px;
   background: rgba(255,255,255,.08);
   border: 1px solid rgba(255,180,210,.3);
   border-radius: 25px;
+  color: #ffe4ef;
   line-height: 2;
-  color: #ffe5f0;
-  box-shadow: 0 0 40px rgba(255, 55, 140, .15);
+  box-shadow: 0 0 35px rgba(255, 50, 140, .15);
 }
 
 .letter p {
-  margin: 14px 0;
+  margin: 12px 0;
 }
 
-/* Surprise */
-
-#surpriseSection {
-  background: linear-gradient(135deg, #190014, #5b0b35, #160010);
-}
-
-.surprise-text {
+.secret-message {
   display: none;
-  margin-top: 25px;
   font-family: 'Great Vibes', cursive;
-  font-size: clamp(35px, 8vw, 55px);
-  color: #ffb5d5;
-  text-shadow: 0 0 20px #ff3189;
-  animation: fadeIn 2s ease;
+  font-size: clamp(35px, 7vw, 52px);
+  color: #ffb4d4;
+  margin-top: 25px;
+  animation: reveal .9s ease;
 }
 
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
-/* Cinematic portrait reveal */
+/* Particle animation */
 
 #cinematic {
-  background:
-    radial-gradient(circle at center, #52102f 0%, #210018 48%, #090007 100%);
-  overflow: hidden;
+  background: radial-gradient(circle, #55102f, #12000d);
   flex-direction: column;
-  gap: 18px;
 }
 
-#cinematic .cinema-title {
+#cinematicTitle {
   font-family: 'Great Vibes', cursive;
-  font-size: clamp(38px, 9vw, 65px);
-  color: #ffc1dc;
-  text-shadow: 0 0 25px #ff2f8b;
-  z-index: 3;
+  font-size: clamp(42px, 9vw, 70px);
+  color: #ffc0dc;
+  text-shadow: 0 0 25px #ff2789;
 }
 
 #animationStage {
   width: min(92vw, 650px);
-  height: min(68vh, 620px);
-  min-height: 360px;
+  height: min(65vh, 580px);
+  min-height: 340px;
   position: relative;
-  perspective: 1000px;
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
 }
 
 #portraitImage {
@@ -220,21 +259,19 @@ h1 {
   object-fit: contain;
   opacity: 0;
   transform: scale(.85) rotateY(12deg);
-  filter: drop-shadow(0 0 25px rgba(255, 60, 145, .6));
-  transition:
-    opacity 2.2s ease,
-    transform 2.2s ease;
+  filter: drop-shadow(0 0 25px #ff3b95);
+  transition: opacity 2s ease, transform 2s ease;
 }
 
 #portraitImage.revealed {
   opacity: 1;
-  transform: scale(1) rotateY(0deg);
-  animation: portraitFloat 5s ease-in-out infinite;
+  transform: scale(1) rotateY(0);
+  animation: photoFloat 5s ease-in-out infinite;
 }
 
-@keyframes portraitFloat {
-  0%, 100% { transform: translateY(0) rotateY(0deg); }
-  50% { transform: translateY(-9px) rotateY(-2deg); }
+@keyframes photoFloat {
+  0%, 100% { transform: translateY(0) rotateY(0); }
+  50% { transform: translateY(-9px) rotateY(-3deg); }
 }
 
 #particleCanvas {
@@ -242,66 +279,109 @@ h1 {
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 2;
   pointer-events: none;
   transition: opacity 2s ease;
 }
 
-#particleCanvas.fade-out {
+#particleCanvas.fade {
   opacity: 0;
 }
 
 #cinemaMessage {
-  color: #ffd5e7;
+  color: #ffe0ed;
+  min-height: 30px;
   font-size: 14px;
-  min-height: 28px;
-  z-index: 3;
+  margin: 8px;
 }
 
-#replayButton {
-  display: none;
-  z-index: 3;
-  margin-top: 5px;
-}
-
-.forever {
+#foreverText {
   font-family: 'Great Vibes', cursive;
-  font-size: clamp(38px, 8vw, 62px);
-  color: #ffb6d5;
-  text-shadow: 0 0 25px #ff2f8b;
-  margin-top: 10px;
+  font-size: clamp(40px, 8vw, 65px);
+  color: #ffc1dc;
+  text-shadow: 0 0 25px #ff2789;
   opacity: 0;
-  transition: opacity 2s ease;
+  transition: opacity 2s;
 }
 
-.forever.show {
+#foreverText.show {
   opacity: 1;
 }
 
+/* Proposal */
+
+#proposal {
+  background: radial-gradient(circle, #71113e, #18000f);
+}
+
+.proposal-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(43px, 9vw, 75px);
+  color: #ffc0dc;
+  text-shadow: 0 0 25px #ff2789;
+  line-height: 1.4;
+}
+
+.proposal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.yes-btn {
+  background: linear-gradient(135deg, #ff4b9d, #b30d5e);
+}
+
+.no-btn {
+  background: #4b2340;
+}
+
+#proposalAnswer {
+  display: none;
+  margin-top: 25px;
+  font-family: 'Great Vibes', cursive;
+  color: #ffc0dc;
+  font-size: 42px;
+}
+
+/* Explosion hearts */
+
+.burst-heart {
+  position: fixed;
+  z-index: 100;
+  pointer-events: none;
+  font-size: 24px;
+  animation: burst 1.5s ease-out forwards;
+}
+
+@keyframes burst {
+  to {
+    transform: translate(var(--x), var(--y)) rotate(360deg) scale(.2);
+    opacity: 0;
+  }
+}
+
 footer {
-  background: #10000e;
-  text-align: center;
   padding: 25px;
-  color: #dba2bd;
+  text-align: center;
+  background: #10000e;
+  color: #e3a6c3;
   font-size: 12px;
 }
 
 @media(max-width: 600px) {
+  .glass-card, .letter {
+    padding: 24px 18px;
+  }
+
   #animationStage {
-    min-height: 330px;
-    height: 58vh;
+    min-height: 300px;
+    height: 55vh;
   }
 
-  .letter {
-    padding: 25px 18px;
-  }
-}
-
-@media(prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    transition-duration: .01ms !important;
-    scroll-behavior: auto !important;
+  .portrait-caption {
+    font-size: 32px;
   }
 }
 </style>
@@ -309,135 +389,198 @@ footer {
 
 <body>
 
-<!-- Welcome -->
+<!-- WELCOME -->
 
 <section id="home">
   <div class="container">
     <div class="heart">❤️</div>
+
     <h1>For My Aadarshni</h1>
+
     <p class="subtitle">
-      Some people make life beautiful just by being in it.<br>
-      And for me, that person is YOU. 💗
+      A little corner of the internet,<br>
+      made with a lot of love, just for you. 💗
     </p>
-    <button class="main-btn" onclick="startExperience()">
+
+    <button class="main-btn" onclick="goTo('memories')">
       Open Your Surprise ❤️
     </button>
   </div>
 </section>
 
-<!-- Memories -->
+<!-- LOVE MESSAGE -->
 
 <section id="memories">
   <div class="container">
-    <div class="section-title">You Are My Happiness</div>
+    <div class="heading">You Are My Happiness</div>
 
-    <div class="memory-card">
+    <div class="glass-card">
       <p>
-        Aadarshni, you are not just a person in my life.
-        You are my favourite feeling, my sweetest thought
-        and the reason behind so many smiles.
+        Aadarshni, you are one of the most beautiful
+        parts of my life.
       </p>
+
       <p>
-        Every little thing about you is special to me.
-        I wish I could make you see yourself through my eyes. ❤️
+        Your smile makes ordinary moments special.
+        Your presence makes everything feel better.
+      </p>
+
+      <p>
+        If I could give you one thing in life,
+        I would give you the ability to see yourself
+        through my eyes. ❤️
       </p>
     </div>
 
-    <button class="main-btn" onclick="goTo('letterSection')">
-      Read My Heart 💌
+    <button class="main-btn" onclick="goTo('portraitSection')">
+      See Someone Special 💖
     </button>
   </div>
 </section>
 
-<!-- Letter -->
+<!-- ONLY AADARSHNI PHOTO -->
+
+<section id="portraitSection">
+  <div class="container">
+    <div class="heading">My Favourite Person</div>
+
+    <div class="portrait-wrap">
+      <div class="portrait-card" id="portraitCard">
+        <img src="aadarshni-wordart.png" alt="Aadarshni">
+      </div>
+    </div>
+
+    <div class="portrait-caption">
+      Beautiful inside and out ❤️
+    </div>
+
+    <button class="main-btn" onclick="goTo('letterSection')">
+      A Letter For You 💌
+    </button>
+  </div>
+</section>
+
+<!-- LOVE LETTER -->
 
 <section id="letterSection">
   <div class="container">
-    <div class="section-title">A Letter For You</div>
+    <div class="heading">My Heart Says...</div>
 
     <div class="letter">
       <p>My Dear Aadarshni, ❤️</p>
 
       <p>
-        I don't know how to explain everything I feel,
-        but I know one thing: you are incredibly precious to me.
+        Sometimes words are not enough to explain
+        how special someone is.
       </p>
 
       <p>
-        I may not always have the perfect words,
-        but my feelings for you are real.
-        I want to see you smile, support your dreams
-        and make beautiful memories with you.
+        You are my favourite thought, my sweetest
+        feeling and someone I always want to see happy.
       </p>
 
       <p>
-        Thank you for being YOU.
-        You will always have a very special place in my heart.
+        I cannot promise that every day will be perfect,
+        but I want to make every day a little more
+        beautiful with you.
       </p>
 
-      <p>With all my love, ❤️</p>
+      <p>
+        Thank you for being you.
+        You mean more to me than words can say.
+      </p>
+
+      <p>Forever with love ❤️</p>
     </div>
 
-    <button class="main-btn" onclick="goTo('surpriseSection')">
-      One More Surprise 💗
+    <br>
+
+    <button class="main-btn" onclick="revealSecret()">
+      Open My Secret Message 🔐
     </button>
-  </div>
-</section>
 
-<!-- Final surprise -->
+    <div class="secret-message" id="secretMessage">
+      You are my once-in-a-lifetime kind of person. ❤️
+    </div>
 
-<section id="surpriseSection">
-  <div class="container">
-    <div class="heart">💖</div>
-    <div class="section-title">One Last Thing...</div>
-
-    <p class="subtitle">
-      There is something I want you to see.
-    </p>
+    <br><br>
 
     <button class="main-btn" onclick="goTo('cinematic'); beginCinema();">
-      Watch Your Surprise ✨
+      Watch The Magic ✨
     </button>
-
-    <div id="surprise" class="surprise-text">
-      I Love You, Aadarshni ❤️
-    </div>
   </div>
 </section>
 
-<!-- Cinematic I LOVE YOU to portrait -->
+<!-- CINEMATIC PARTICLE PHOTO -->
 
 <section id="cinematic">
-  <div class="cinema-title">I Love You ❤️</div>
+  <div id="cinematicTitle">I Love You ❤️</div>
 
   <div id="animationStage">
-    <img
-      id="portraitImage"
-      src="aadarshni-wordart.png"
-      alt="Aadarshni's portrait"
-    >
+    <img id="portraitImage" src="aadarshni-wordart.png" alt="Aadarshni's portrait">
     <canvas id="particleCanvas"></canvas>
   </div>
 
   <div id="cinemaMessage">
-    A little surprise made with love...
+    A special moment, made just for you...
   </div>
 
-  <div class="forever" id="foreverText">
+  <div id="foreverText">
     Forever Yours, Aadarshni ❤️
   </div>
 
-  <button class="main-btn" id="replayButton" onclick="beginCinema()">
+  <br>
+
+  <button class="main-btn" id="replayButton" style="display:none" onclick="beginCinema()">
     Watch Again ❤️
+  </button>
+
+  <br>
+
+  <button class="main-btn" onclick="goTo('proposal')">
+    One Last Question 💍
   </button>
 </section>
 
+<!-- PROPOSAL -->
+
+<section id="proposal">
+  <div class="container">
+    <div class="heart">💗</div>
+
+    <div class="proposal-title">
+      Aadarshni,<br>
+      Will You Stay With Me Forever?
+    </div>
+
+    <p class="subtitle">
+      You make my world a more beautiful place.
+    </p>
+
+    <div class="proposal-buttons">
+      <button class="main-btn yes-btn" onclick="sayYes()">
+        Yes, Forever ❤️
+      </button>
+
+      <button class="main-btn no-btn" onclick="moveNo(this)">
+        Let Me Think 🙈
+      </button>
+    </div>
+
+    <div id="proposalAnswer">
+      You just made my heart smile! ❤️
+    </div>
+  </div>
+</section>
+
 <footer>
-  Made with endless love ❤️ Just for Aadarshni.
+  Made with endless love ❤️<br>
+  Just for Aadarshni.
 </footer>
 
 <script>
-/* Navigation */
+
+/* NAVIGATION */
 
 function goTo(id) {
   document.getElementById(id).scrollIntoView({
@@ -445,55 +588,135 @@ function goTo(id) {
   });
 }
 
-function startExperience() {
-  goTo('memories');
-}
-
-/* Floating hearts */
+/* FLOATING HEARTS */
 
 function createFloatingHeart() {
   const heart = document.createElement('div');
+
   heart.className = 'floating-heart';
-  heart.textContent = ['❤️', '💗', '💕', '💖', '✨'][
-    Math.floor(Math.random() * 5)
-  ];
+
+  const symbols = ['❤️', '💗', '💕', '💖', '✨'];
+
+  heart.textContent =
+    symbols[Math.floor(Math.random() * symbols.length)];
 
   heart.style.left = Math.random() * 100 + 'vw';
-  heart.style.fontSize = (14 + Math.random() * 22) + 'px';
-  heart.style.animationDuration = (5 + Math.random() * 6) + 's';
+  heart.style.fontSize = (14 + Math.random() * 20) + 'px';
+  heart.style.animationDuration = (5 + Math.random() * 5) + 's';
 
   document.body.appendChild(heart);
 
   setTimeout(() => heart.remove(), 11000);
 }
 
-setInterval(createFloatingHeart, 700);
+setInterval(createFloatingHeart, 750);
 
-/* Show surprise text */
+/* 3D PORTRAIT MOVEMENT */
 
-function showSurprise() {
-  document.getElementById('surprise').style.display = 'block';
+const portraitCard = document.getElementById('portraitCard');
+
+portraitCard.addEventListener('mousemove', function(e) {
+  const rect = portraitCard.getBoundingClientRect();
+
+  const x = (e.clientX - rect.left) / rect.width;
+  const y = (e.clientY - rect.top) / rect.height;
+
+  const rotateY = (x - .5) * 16;
+  const rotateX = (.5 - y) * 16;
+
+  portraitCard.style.transform =
+    `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
+});
+
+portraitCard.addEventListener('mouseleave', function() {
+  portraitCard.style.transform =
+    'rotateX(0deg) rotateY(0deg) scale(1)';
+});
+
+/* SECRET MESSAGE */
+
+function revealSecret() {
+  const secret = document.getElementById('secretMessage');
+
+  secret.style.display = 'block';
+
+  heartExplosion(
+    window.innerWidth / 2,
+    window.innerHeight / 2
+  );
 }
 
-/* Portrait particle animation */
+/* HEART EXPLOSION */
+
+function heartExplosion(x, y) {
+  const symbols = ['❤️', '💗', '💖', '💕', '✨'];
+
+  for (let i = 0; i < 35; i++) {
+    const heart = document.createElement('div');
+
+    heart.className = 'burst-heart';
+    heart.textContent =
+      symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left = x + 'px';
+    heart.style.top = y + 'px';
+
+    heart.style.setProperty(
+      '--x',
+      (Math.random() - .5) * 450 + 'px'
+    );
+
+    heart.style.setProperty(
+      '--y',
+      (Math.random() - .5) * 450 + 'px'
+    );
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 1600);
+  }
+}
+
+/* PROPOSAL */
+
+function sayYes() {
+  document.getElementById('proposalAnswer').style.display = 'block';
+
+  heartExplosion(
+    window.innerWidth / 2,
+    window.innerHeight / 2
+  );
+}
+
+function moveNo(button) {
+  button.textContent = 'Think Again 🙈';
+
+  const maxX = Math.max(0, window.innerWidth - button.offsetWidth - 30);
+  const maxY = Math.max(0, window.innerHeight - button.offsetHeight - 30);
+
+  button.style.position = 'fixed';
+  button.style.left = Math.random() * maxX + 'px';
+  button.style.top = Math.random() * maxY + 'px';
+  button.style.zIndex = '50';
+}
+
+/* PHOTO PARTICLE ANIMATION */
 
 const canvas = document.getElementById('particleCanvas');
 const ctx = canvas.getContext('2d');
+
 const stage = document.getElementById('animationStage');
-const portrait = document.getElementById('portraitImage');
+const photo = document.getElementById('portraitImage');
+
 const message = document.getElementById('cinemaMessage');
 const forever = document.getElementById('foreverText');
 const replay = document.getElementById('replayButton');
 
 let particles = [];
 let animationFrame = null;
-let cinemaStarted = false;
 let stageWidth = 0;
 let stageHeight = 0;
 let animationStart = 0;
-
-const photo = new Image();
-photo.src = 'aadarshni-wordart.png';
 
 function resizeCanvas() {
   const rect = stage.getBoundingClientRect();
@@ -508,44 +731,42 @@ function resizeCanvas() {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 
-window.addEventListener('resize', () => {
-  resizeCanvas();
-});
+window.addEventListener('resize', resizeCanvas);
 
-/* Make particle positions from image pixels */
+/* GET PHOTO PIXELS */
 
 function getPhotoPoints() {
-  const sampleCanvas = document.createElement('canvas');
-  const sampleCtx = sampleCanvas.getContext('2d');
+  const sample = document.createElement('canvas');
+  const sampleCtx = sample.getContext('2d');
 
-  const maxW = Math.min(360, Math.floor(stageWidth * 0.72));
-  const maxH = Math.min(420, Math.floor(stageHeight * 0.78));
+  const maxW = Math.min(340, stageWidth * .72);
+  const maxH = Math.min(420, stageHeight * .78);
 
   const scale = Math.min(
     maxW / photo.naturalWidth,
     maxH / photo.naturalHeight
   );
 
-  const imgW = Math.max(1, Math.floor(photo.naturalWidth * scale));
-  const imgH = Math.max(1, Math.floor(photo.naturalHeight * scale));
+  const w = Math.max(1, Math.floor(photo.naturalWidth * scale));
+  const h = Math.max(1, Math.floor(photo.naturalHeight * scale));
 
-  sampleCanvas.width = imgW;
-  sampleCanvas.height = imgH;
+  sample.width = w;
+  sample.height = h;
 
-  sampleCtx.drawImage(photo, 0, 0, imgW, imgH);
+  sampleCtx.drawImage(photo, 0, 0, w, h);
 
-  const pixels = sampleCtx.getImageData(0, 0, imgW, imgH).data;
+  const pixels = sampleCtx.getImageData(0, 0, w, h).data;
+
   const points = [];
 
-  const offsetX = (stageWidth - imgW) / 2;
-  const offsetY = (stageHeight - imgH) / 2;
+  const offsetX = (stageWidth - w) / 2;
+  const offsetY = (stageHeight - h) / 2;
 
-  for (let y = 0; y < imgH; y += 4) {
-    for (let x = 0; x < imgW; x += 4) {
-      const i = (y * imgW + x) * 4;
-      const alpha = pixels[i + 3];
+  for (let y = 0; y < h; y += 4) {
+    for (let x = 0; x < w; x += 4) {
+      const i = (y * w + x) * 4;
 
-      if (alpha > 100) {
+      if (pixels[i + 3] > 100) {
         points.push({
           x: offsetX + x,
           y: offsetY + y,
@@ -558,40 +779,40 @@ function getPhotoPoints() {
   return points;
 }
 
-/* Initial I LOVE YOU particle positions */
+/* GET I LOVE YOU TEXT PIXELS */
 
 function getTextPoints() {
-  const textCanvas = document.createElement('canvas');
-  const textCtx = textCanvas.getContext('2d');
+  const temp = document.createElement('canvas');
+  const tempCtx = temp.getContext('2d');
 
-  textCanvas.width = Math.floor(stageWidth);
-  textCanvas.height = Math.floor(stageHeight);
+  temp.width = Math.floor(stageWidth);
+  temp.height = Math.floor(stageHeight);
 
-  const fontSize = Math.min(65, stageWidth * 0.15);
+  const size = Math.min(65, stageWidth * .15);
 
-  textCtx.font = `bold ${fontSize}px Arial`;
-  textCtx.textAlign = 'center';
-  textCtx.textBaseline = 'middle';
-  textCtx.fillStyle = 'white';
+  tempCtx.font = `bold ${size}px Arial`;
+  tempCtx.textAlign = 'center';
+  tempCtx.textBaseline = 'middle';
+  tempCtx.fillStyle = 'white';
 
-  textCtx.fillText(
+  tempCtx.fillText(
     'I LOVE YOU',
     stageWidth / 2,
     stageHeight / 2
   );
 
-  const data = textCtx.getImageData(
-    0, 0, textCanvas.width, textCanvas.height
+  const data = tempCtx.getImageData(
+    0, 0, temp.width, temp.height
   ).data;
 
   const points = [];
 
-  for (let y = 0; y < textCanvas.height; y += 5) {
-    for (let x = 0; x < textCanvas.width; x += 5) {
-      const index = (y * textCanvas.width + x) * 4;
+  for (let y = 0; y < temp.height; y += 5) {
+    for (let x = 0; x < temp.width; x += 5) {
+      const i = (y * temp.width + x) * 4;
 
-      if (data[index + 3] > 100) {
-        points.push({ x, y });
+      if (data[i + 3] > 100) {
+        points.push({x, y});
       }
     }
   }
@@ -599,31 +820,35 @@ function getTextPoints() {
   return points;
 }
 
-/* Create particles */
+/* CREATE PARTICLES */
 
 function createParticles() {
-  const photoPoints = getPhotoPoints();
-  const textPoints = getTextPoints();
+  const targets = getPhotoPoints();
+  const starts = getTextPoints();
 
-  particles = photoPoints.map((point, index) => {
-    const start = textPoints[index % textPoints.length];
+  if (!starts.length || !targets.length) {
+    message.textContent = 'Could not create the animation.';
+    return false;
+  }
+
+  particles = targets.map((point, i) => {
+    const start = starts[i % starts.length];
 
     return {
-      x: start.x + (Math.random() - .5) * 35,
-      y: start.y + (Math.random() - .5) * 35,
       startX: start.x,
       startY: start.y,
       targetX: point.x,
       targetY: point.y,
       color: point.color,
       size: 1.5 + Math.random() * 1.2,
-      phase: Math.random() * Math.PI * 2,
-      depth: Math.random() * 1.5
+      phase: Math.random() * Math.PI * 2
     };
   });
+
+  return true;
 }
 
-/* Animate particles */
+/* DRAW PARTICLES */
 
 function drawParticles(progress) {
   ctx.clearRect(0, 0, stageWidth, stageHeight);
@@ -633,26 +858,29 @@ function drawParticles(progress) {
   particles.forEach(p => {
     const drift = (1 - eased) * 12;
 
-    const x = p.startX + (p.targetX - p.startX) * eased
-      + Math.sin(p.phase + progress * 8) * drift;
+    const x =
+      p.startX +
+      (p.targetX - p.startX) * eased +
+      Math.sin(p.phase + progress * 8) * drift;
 
-    const y = p.startY + (p.targetY - p.startY) * eased
-      + Math.cos(p.phase + progress * 8) * drift;
-
-    const pulse = 0.75 + Math.sin(p.phase + performance.now() / 300) * 0.25;
+    const y =
+      p.startY +
+      (p.targetY - p.startY) * eased +
+      Math.cos(p.phase + progress * 8) * drift;
 
     ctx.beginPath();
+
     ctx.fillStyle = progress > .7
       ? p.color
-      : `rgba(255,${90 + Math.floor(pulse * 90)},190,0.95)`;
+      : '#ff9bc6';
 
-    ctx.shadowBlur = progress > .7 ? 4 : 12;
-    ctx.shadowColor = '#ff5ca8';
+    ctx.shadowBlur = 10;
+    ctx.shadowColor = '#ff4e9f';
 
     ctx.arc(
       x,
       y,
-      p.size * pulse,
+      p.size,
       0,
       Math.PI * 2
     );
@@ -663,44 +891,33 @@ function drawParticles(progress) {
   ctx.shadowBlur = 0;
 }
 
-/* Main animation sequence */
+/* START CINEMATIC */
 
 function beginCinema() {
   if (animationFrame) {
     cancelAnimationFrame(animationFrame);
-    animationFrame = null;
   }
 
-  cinemaStarted = true;
   resizeCanvas();
-
-  canvas.classList.remove('fade-out');
-  portrait.classList.remove('revealed');
-  forever.classList.remove('show');
-  replay.style.display = 'none';
-
-  portrait.style.opacity = '0';
-  message.textContent = 'I Love You... ❤️';
 
   if (!photo.complete || !photo.naturalWidth) {
     message.textContent =
-      'Photo load nahi hui. Check karo: aadarshni-wordart.png';
+      'Please check aadarshni-wordart.png in your repository.';
     return;
   }
 
-  createParticles();
+  canvas.classList.remove('fade');
+  photo.classList.remove('revealed');
+  forever.classList.remove('show');
+
+  replay.style.display = 'none';
+
+  if (!createParticles()) return;
 
   animationStart = performance.now();
 
   function animate(now) {
     const elapsed = (now - animationStart) / 1000;
-
-    /*
-      0–1 sec: I LOVE YOU particles
-      1–4 sec: particles form portrait
-      4–6 sec: portrait settles
-      6 sec onward: clear photo reveal
-    */
 
     if (elapsed < 1) {
       drawParticles(0);
@@ -708,26 +925,29 @@ function beginCinema() {
     }
     else if (elapsed < 4.5) {
       drawParticles((elapsed - 1) / 3.5);
-      message.textContent = 'Every little particle is made with love...';
+      message.textContent = 'Every particle is made with love...';
     }
     else if (elapsed < 6) {
       drawParticles(1);
-      message.textContent = 'This is how beautiful you are to me...';
+      message.textContent = 'A little magic, just for you...';
     }
     else if (elapsed < 8) {
       drawParticles(1);
-      portrait.classList.add('revealed');
-      canvas.classList.add('fade-out');
-      message.textContent = 'My favourite person. My Aadarshni. ❤️';
+      photo.classList.add('revealed');
+      canvas.classList.add('fade');
+      message.textContent = 'My favourite person. Aadarshni. ❤️';
     }
     else {
       ctx.clearRect(0, 0, stageWidth, stageHeight);
-      canvas.classList.add('fade-out');
-      portrait.classList.add('revealed');
+      canvas.classList.add('fade');
+
+      photo.classList.add('revealed');
       forever.classList.add('show');
+
       message.textContent = 'You are my forever favourite.';
 
       replay.style.display = 'inline-block';
+      animationFrame = null;
       return;
     }
 
@@ -737,16 +957,14 @@ function beginCinema() {
   animationFrame = requestAnimationFrame(animate);
 }
 
-/* Load image before animation */
+/* IMAGE LOAD */
 
-photo.onload = function() {
-  resizeCanvas();
-};
+photo.addEventListener('load', resizeCanvas);
 
-photo.onerror = function() {
+photo.addEventListener('error', function() {
   message.textContent =
-    'Image not found. Upload aadarshni-wordart.png in the same folder as index.html.';
-};
+    'Image not found. Please upload aadarshni-wordart.png.';
+});
 
 window.addEventListener('load', resizeCanvas);
 
