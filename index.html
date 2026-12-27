@@ -4,699 +4,751 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>For Aadarshni ❤️</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: 'Poppins', sans-serif;
-    color: white;
-    background: linear-gradient(135deg, #16051e, #4d103f, #971957);
-    overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background: #10000e;
+  overflow-x: hidden;
 }
 
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background:
-      radial-gradient(circle at 15% 20%, #ff4fa333, transparent 35%),
-      radial-gradient(circle at 85% 75%, #ffb6d922, transparent 35%);
-    pointer-events: none;
-    z-index: -1;
+button {
+  font-family: inherit;
+  cursor: pointer;
 }
 
 section {
-    min-height: 100vh;
-    padding: 80px 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    position: relative;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 18px;
+}
+
+#home {
+  background:
+    radial-gradient(circle at 50% 35%, #75143f 0%, #350b28 42%, #10000e 100%);
+  overflow: hidden;
 }
 
 .container {
-    width: 100%;
-    max-width: 850px;
-    margin: auto;
+  width: 100%;
+  max-width: 850px;
+  position: relative;
+  z-index: 2;
 }
-
-.small-title {
-    color: #ffc3df;
-    letter-spacing: 5px;
-    font-size: 12px;
-    text-transform: uppercase;
-}
-
-h1 {
-    font-size: clamp(45px, 9vw, 80px);
-    margin: 20px 0;
-    font-family: 'Great Vibes', cursive;
-    color: #ffb5d6;
-    text-shadow: 0 0 25px #ff4f9b;
-}
-
-h2 {
-    font-size: clamp(32px, 6vw, 50px);
-    font-family: 'Great Vibes', cursive;
-    color: #ffc3df;
-    margin-bottom: 20px;
-}
-
-p {
-    color: #ffe3ef;
-    line-height: 1.9;
-}
-
-.btn {
-    display: inline-block;
-    border: 1px solid #ffffff30;
-    padding: 15px 30px;
-    margin: 25px 8px 0;
-    border-radius: 40px;
-    color: white;
-    background: linear-gradient(90deg, #ff398b, #b72cff);
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    box-shadow: 0 0 25px #ff398b66;
-    transition: .3s;
-}
-
-.btn:hover {
-    transform: translateY(-5px) scale(1.05);
-    box-shadow: 0 0 35px #ff398b;
-}
-
-.glow {
-    animation: glow 2s infinite alternate;
-}
-
-@keyframes glow {
-    from { text-shadow: 0 0 10px #ff5caa; }
-    to { text-shadow: 0 0 35px #ff8dc5, 0 0 60px #ff4b9c; }
-}
-
-/* FLOATING HEARTS */
 
 .heart {
-    position: fixed;
-    bottom: -40px;
-    color: #ff80b7;
-    pointer-events: none;
-    animation: floatUp linear forwards;
-    z-index: 20;
-}
-
-@keyframes floatUp {
-    to {
-        transform: translateY(-110vh) rotate(360deg);
-        opacity: 0;
-    }
-}
-
-/* GLASS CARD */
-
-.card {
-    background: #ffffff12;
-    border: 1px solid #ffffff30;
-    border-radius: 25px;
-    padding: 35px 25px;
-    backdrop-filter: blur(15px);
-    box-shadow: 0 15px 50px #00000025;
-}
-
-/* 3D LOVE PARTICLE PORTRAIT */
-
-.particle-portrait {
-    width: min(540px, 95vw);
-    margin: 35px auto;
-    padding: 15px;
-    position: relative;
-    perspective: 1000px;
-    border-radius: 30px;
-    background: linear-gradient(135deg, #ff4b9c33, #ffffff0a);
-    border: 1px solid #ffb5d655;
-    box-shadow: 0 0 45px #ff4b9c44;
-    backdrop-filter: blur(12px);
-    transition: .3s;
-}
-
-#portraitCanvas {
-    width: 100%;
-    height: 430px;
-    display: block;
-    border-radius: 20px;
-}
-
-.portrait-caption {
-    text-align: center;
-    padding: 12px 0 5px;
-    color: #ffc3df;
-    font-size: 13px;
-    letter-spacing: 1px;
-    text-shadow: 0 0 12px #ff4b9c;
-}
-
-/* LETTER */
-
-.hidden {
-    display: none;
-}
-
-#letter {
-    margin-top: 25px;
-    text-align: left;
-    animation: appear 1s ease;
-}
-
-#letter p {
-    margin: 12px 0;
-}
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(25px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* FINAL SURPRISE */
-
-#finalSurprise {
-    display: none;
-    animation: appear 1.2s ease;
-}
-
-.big-heart {
-    font-size: 100px;
-    display: inline-block;
-    animation: heartbeat 1s infinite;
-    filter: drop-shadow(0 0 25px #ff4b9c);
+  font-size: 65px;
+  animation: heartbeat 1.4s infinite;
+  filter: drop-shadow(0 0 20px #ff4f9a);
 }
 
 @keyframes heartbeat {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.18); }
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+
+h1 {
+  font-size: clamp(36px, 8vw, 65px);
+  color: #ffb6d5;
+  text-shadow: 0 0 25px #ff2e88;
+  margin: 15px 0;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #ffd8e8;
+  line-height: 1.8;
+  margin: 15px auto 28px;
+}
+
+.main-btn {
+  border: none;
+  border-radius: 50px;
+  padding: 14px 30px;
+  background: linear-gradient(135deg, #ff3d91, #b51665);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 0 25px #ff2384;
+  transition: .3s;
+}
+
+.main-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 35px #ff69a9;
+}
+
+/* Floating hearts */
+
+.floating-heart {
+  position: fixed;
+  bottom: -40px;
+  color: #ff76ad;
+  pointer-events: none;
+  z-index: 1;
+  animation: floatUp linear forwards;
+  opacity: .75;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-115vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Sections */
+
+#memories {
+  background: linear-gradient(150deg, #210019, #510b32, #180014);
+}
+
+.section-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(42px, 8vw, 65px);
+  color: #ffb5d5;
+  margin-bottom: 18px;
+  text-shadow: 0 0 20px #ff3189;
+}
+
+.memory-card {
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 28px 22px;
+  border: 1px solid rgba(255, 160, 200, .3);
+  border-radius: 25px;
+  background: rgba(255,255,255,.07);
+  box-shadow: 0 0 35px rgba(255, 40, 130, .13);
+  backdrop-filter: blur(12px);
+  line-height: 1.9;
+  color: #ffe1ee;
+}
+
+/* Love letter */
+
+#letterSection {
+  background: radial-gradient(circle, #4a0c30, #13000f);
+}
+
+.letter {
+  max-width: 650px;
+  padding: 35px 25px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,180,210,.3);
+  border-radius: 25px;
+  line-height: 2;
+  color: #ffe5f0;
+  box-shadow: 0 0 40px rgba(255, 55, 140, .15);
+}
+
+.letter p {
+  margin: 14px 0;
+}
+
+/* Surprise */
+
+#surpriseSection {
+  background: linear-gradient(135deg, #190014, #5b0b35, #160010);
+}
+
+.surprise-text {
+  display: none;
+  margin-top: 25px;
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(35px, 8vw, 55px);
+  color: #ffb5d5;
+  text-shadow: 0 0 20px #ff3189;
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cinematic portrait reveal */
+
+#cinematic {
+  background:
+    radial-gradient(circle at center, #52102f 0%, #210018 48%, #090007 100%);
+  overflow: hidden;
+  flex-direction: column;
+  gap: 18px;
+}
+
+#cinematic .cinema-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(38px, 9vw, 65px);
+  color: #ffc1dc;
+  text-shadow: 0 0 25px #ff2f8b;
+  z-index: 3;
+}
+
+#animationStage {
+  width: min(92vw, 650px);
+  height: min(68vh, 620px);
+  min-height: 360px;
+  position: relative;
+  perspective: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#portraitImage {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transform: scale(.85) rotateY(12deg);
+  filter: drop-shadow(0 0 25px rgba(255, 60, 145, .6));
+  transition:
+    opacity 2.2s ease,
+    transform 2.2s ease;
+}
+
+#portraitImage.revealed {
+  opacity: 1;
+  transform: scale(1) rotateY(0deg);
+  animation: portraitFloat 5s ease-in-out infinite;
+}
+
+@keyframes portraitFloat {
+  0%, 100% { transform: translateY(0) rotateY(0deg); }
+  50% { transform: translateY(-9px) rotateY(-2deg); }
+}
+
+#particleCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+  transition: opacity 2s ease;
+}
+
+#particleCanvas.fade-out {
+  opacity: 0;
+}
+
+#cinemaMessage {
+  color: #ffd5e7;
+  font-size: 14px;
+  min-height: 28px;
+  z-index: 3;
+}
+
+#replayButton {
+  display: none;
+  z-index: 3;
+  margin-top: 5px;
+}
+
+.forever {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(38px, 8vw, 62px);
+  color: #ffb6d5;
+  text-shadow: 0 0 25px #ff2f8b;
+  margin-top: 10px;
+  opacity: 0;
+  transition: opacity 2s ease;
+}
+
+.forever.show {
+  opacity: 1;
 }
 
 footer {
-    padding: 25px;
-    text-align: center;
-    color: #ffc3df;
-    font-size: 13px;
+  background: #10000e;
+  text-align: center;
+  padding: 25px;
+  color: #dba2bd;
+  font-size: 12px;
 }
 
-/* MOBILE */
+@media(max-width: 600px) {
+  #animationStage {
+    min-height: 330px;
+    height: 58vh;
+  }
 
-@media(max-width:600px) {
-    section {
-        padding: 65px 18px;
-    }
-
-    .card {
-        padding: 28px 18px;
-    }
-
-    #portraitCanvas {
-        height: 340px;
-    }
-
-    .particle-portrait {
-        padding: 10px;
-    }
+  .letter {
+    padding: 25px 18px;
+  }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .glow, .big-heart { animation: none; }
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- WELCOME SECTION -->
+<!-- Welcome -->
 
 <section id="home">
-    <div class="container">
-
-        <div class="small-title">
-            A little world made for you
-        </div>
-
-        <h1 class="glow">Hey Aadarshni ❤️</h1>
-
-        <p>
-            I made something special for you.<br>
-            Every little part of this page carries a little love.
-        </p>
-
-        <button class="btn" onclick="goTo('memories')">
-            Open Your Surprise 💝
-        </button>
-
-    </div>
+  <div class="container">
+    <div class="heart">❤️</div>
+    <h1>For My Aadarshni</h1>
+    <p class="subtitle">
+      Some people make life beautiful just by being in it.<br>
+      And for me, that person is YOU. 💗
+    </p>
+    <button class="main-btn" onclick="startExperience()">
+      Open Your Surprise ❤️
+    </button>
+  </div>
 </section>
 
-
-<!-- 3D PHOTO SECTION -->
+<!-- Memories -->
 
 <section id="memories">
-    <div class="container">
+  <div class="container">
+    <div class="section-title">You Are My Happiness</div>
 
-        <div class="small-title">
-            My favourite person
-        </div>
-
-        <h2>You Are Special ✨</h2>
-
-        <div class="particle-portrait">
-
-            <canvas id="portraitCanvas"></canvas>
-
-            <div class="portrait-caption">
-                Made of a thousand little loves ❤️
-            </div>
-
-        </div>
-
-        <p>
-            Some people make ordinary moments beautiful.<br>
-            You are one of those people, Aadarshni. ❤️
-        </p>
-
-        <button class="btn" onclick="goTo('letterSection')">
-            Read My Letter 💌
-        </button>
-
+    <div class="memory-card">
+      <p>
+        Aadarshni, you are not just a person in my life.
+        You are my favourite feeling, my sweetest thought
+        and the reason behind so many smiles.
+      </p>
+      <p>
+        Every little thing about you is special to me.
+        I wish I could make you see yourself through my eyes. ❤️
+      </p>
     </div>
+
+    <button class="main-btn" onclick="goTo('letterSection')">
+      Read My Heart 💌
+    </button>
+  </div>
 </section>
 
-
-<!-- LOVE LETTER SECTION -->
+<!-- Letter -->
 
 <section id="letterSection">
-    <div class="container">
+  <div class="container">
+    <div class="section-title">A Letter For You</div>
 
-        <div class="small-title">
-            From my heart to yours
-        </div>
+    <div class="letter">
+      <p>My Dear Aadarshni, ❤️</p>
 
-        <h2>A Letter For You 💗</h2>
+      <p>
+        I don't know how to explain everything I feel,
+        but I know one thing: you are incredibly precious to me.
+      </p>
 
-        <div class="card">
+      <p>
+        I may not always have the perfect words,
+        but my feelings for you are real.
+        I want to see you smile, support your dreams
+        and make beautiful memories with you.
+      </p>
 
-            <p>
-                I have something to tell you,
-                something that words can never fully explain.
-            </p>
+      <p>
+        Thank you for being YOU.
+        You will always have a very special place in my heart.
+      </p>
 
-            <button class="btn" onclick="openLetter()">
-                Open My Letter 💌
-            </button>
-
-            <div id="letter" class="hidden">
-
-                <p>Dear Aadarshni, ❤️</p>
-
-                <p>
-                    I don't know how to explain it perfectly,
-                    but you make my world a little brighter.
-                </p>
-
-                <p>
-                    Your smile, your presence and the little
-                    things about you make you so special.
-                </p>
-
-                <p>
-                    I may not always have the perfect words,
-                    but I hope you always know how much
-                    you mean to me.
-                </p>
-
-                <p>
-                    If I could make one wish, it would be to
-                    see you smiling every single day.
-                </p>
-
-                <p>With lots of love, ❤️</p>
-
-                <p>
-                    <strong>Someone who cares about you.</strong>
-                </p>
-
-            </div>
-
-        </div>
-
-        <button class="btn" onclick="goTo('surpriseSection')">
-            One Last Surprise 🎁
-        </button>
-
+      <p>With all my love, ❤️</p>
     </div>
+
+    <button class="main-btn" onclick="goTo('surpriseSection')">
+      One More Surprise 💗
+    </button>
+  </div>
 </section>
 
-
-<!-- FINAL SURPRISE SECTION -->
+<!-- Final surprise -->
 
 <section id="surpriseSection">
-    <div class="container">
+  <div class="container">
+    <div class="heart">💖</div>
+    <div class="section-title">One Last Thing...</div>
 
-        <div class="small-title">
-            Just for you
-        </div>
+    <p class="subtitle">
+      There is something I want you to see.
+    </p>
 
-        <h2>One More Thing...</h2>
+    <button class="main-btn" onclick="goTo('cinematic'); beginCinema();">
+      Watch Your Surprise ✨
+    </button>
 
-        <div class="card">
-
-            <p>
-                There is something I want you to remember.
-            </p>
-
-            <button class="btn" onclick="showFinalSurprise()">
-                Tap For A Surprise ❤️
-            </button>
-
-            <div id="finalSurprise">
-
-                <div class="big-heart">❤️</div>
-
-                <h1 class="glow">Aadarshni</h1>
-
-                <p>
-                    You are one of a kind.<br>
-                    Never stop smiling, never stop shining.<br>
-                    You deserve all the happiness in the world.
-                </p>
-
-                <h2 style="margin-top:25px;">
-                    You Are Truly Special! 💖
-                </h2>
-
-            </div>
-
-        </div>
-
+    <div id="surprise" class="surprise-text">
+      I Love You, Aadarshni ❤️
     </div>
+  </div>
 </section>
 
+<!-- Cinematic I LOVE YOU to portrait -->
+
+<section id="cinematic">
+  <div class="cinema-title">I Love You ❤️</div>
+
+  <div id="animationStage">
+    <img
+      id="portraitImage"
+      src="aadarshni-wordart.png"
+      alt="Aadarshni's portrait"
+    >
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <div id="cinemaMessage">
+    A little surprise made with love...
+  </div>
+
+  <div class="forever" id="foreverText">
+    Forever Yours, Aadarshni ❤️
+  </div>
+
+  <button class="main-btn" id="replayButton" onclick="beginCinema()">
+    Watch Again ❤️
+  </button>
+</section>
 
 <footer>
-    Made with ❤️ just for Aadarshni
+  Made with endless love ❤️ Just for Aadarshni.
 </footer>
 
-
 <script>
-
-/* PAGE NAVIGATION */
+/* Navigation */
 
 function goTo(id) {
-    document.getElementById(id).scrollIntoView({
-        behavior: "smooth"
-    });
+  document.getElementById(id).scrollIntoView({
+    behavior: 'smooth'
+  });
 }
 
-
-/* LOVE LETTER */
-
-function openLetter() {
-    document.getElementById("letter").classList.remove("hidden");
+function startExperience() {
+  goTo('memories');
 }
 
+/* Floating hearts */
 
-/* FINAL SURPRISE */
+function createFloatingHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'floating-heart';
+  heart.textContent = ['❤️', '💗', '💕', '💖', '✨'][
+    Math.floor(Math.random() * 5)
+  ];
 
-function showFinalSurprise() {
-    document.getElementById("finalSurprise").style.display = "block";
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.fontSize = (14 + Math.random() * 22) + 'px';
+  heart.style.animationDuration = (5 + Math.random() * 6) + 's';
 
-    for (let i = 0; i < 30; i++) {
-        setTimeout(createHeart, i * 100);
-    }
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 11000);
 }
 
+setInterval(createFloatingHeart, 700);
 
-/* FLOATING HEARTS */
+/* Show surprise text */
 
-function createHeart() {
-    const heart = document.createElement("div");
-
-    heart.className = "heart";
-
-    heart.innerHTML = ["❤️", "💕", "💗", "💖", "💘"][
-        Math.floor(Math.random() * 5)
-    ];
-
-    heart.style.left = Math.random() * 100 + "vw";
-    heart.style.fontSize = (15 + Math.random() * 25) + "px";
-    heart.style.animationDuration = (4 + Math.random() * 5) + "s";
-
-    document.body.appendChild(heart);
-
-    setTimeout(() => heart.remove(), 9000);
+function showSurprise() {
+  document.getElementById('surprise').style.display = 'block';
 }
 
-setInterval(createHeart, 650);
+/* Portrait particle animation */
 
-
-/* 3D LOVE PARTICLE PORTRAIT */
-
-const canvas = document.getElementById("portraitCanvas");
-const ctx = canvas.getContext("2d");
-
-const portraitImage = new Image();
-portraitImage.src = "aadarshni-wordart.png";
+const canvas = document.getElementById('particleCanvas');
+const ctx = canvas.getContext('2d');
+const stage = document.getElementById('animationStage');
+const portrait = document.getElementById('portraitImage');
+const message = document.getElementById('cinemaMessage');
+const forever = document.getElementById('foreverText');
+const replay = document.getElementById('replayButton');
 
 let particles = [];
-let mouseX = 0;
-let mouseY = 0;
-let rotationX = 0;
-let rotationY = 0;
-let portraitReady = false;
+let animationFrame = null;
+let cinemaStarted = false;
+let stageWidth = 0;
+let stageHeight = 0;
+let animationStart = 0;
 
-function resizePortrait() {
-    const rect = canvas.getBoundingClientRect();
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+const photo = new Image();
+photo.src = 'aadarshni-wordart.png';
 
-    canvas.width = rect.width * dpr;
-    canvas.height = rect.height * dpr;
+function resizeCanvas() {
+  const rect = stage.getBoundingClientRect();
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+  stageWidth = rect.width;
+  stageHeight = rect.height;
+
+  canvas.width = Math.round(stageWidth * dpr);
+  canvas.height = Math.round(stageHeight * dpr);
+
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 
-function createPortrait() {
+window.addEventListener('resize', () => {
+  resizeCanvas();
+});
 
-    const offscreen = document.createElement("canvas");
-    const octx = offscreen.getContext("2d");
+/* Make particle positions from image pixels */
 
-    const size = 300;
+function getPhotoPoints() {
+  const sampleCanvas = document.createElement('canvas');
+  const sampleCtx = sampleCanvas.getContext('2d');
 
-    offscreen.width = size;
-    offscreen.height = size;
+  const maxW = Math.min(360, Math.floor(stageWidth * 0.72));
+  const maxH = Math.min(420, Math.floor(stageHeight * 0.78));
 
-    const scale = Math.min(
-        size / portraitImage.width,
-        size / portraitImage.height
+  const scale = Math.min(
+    maxW / photo.naturalWidth,
+    maxH / photo.naturalHeight
+  );
+
+  const imgW = Math.max(1, Math.floor(photo.naturalWidth * scale));
+  const imgH = Math.max(1, Math.floor(photo.naturalHeight * scale));
+
+  sampleCanvas.width = imgW;
+  sampleCanvas.height = imgH;
+
+  sampleCtx.drawImage(photo, 0, 0, imgW, imgH);
+
+  const pixels = sampleCtx.getImageData(0, 0, imgW, imgH).data;
+  const points = [];
+
+  const offsetX = (stageWidth - imgW) / 2;
+  const offsetY = (stageHeight - imgH) / 2;
+
+  for (let y = 0; y < imgH; y += 4) {
+    for (let x = 0; x < imgW; x += 4) {
+      const i = (y * imgW + x) * 4;
+      const alpha = pixels[i + 3];
+
+      if (alpha > 100) {
+        points.push({
+          x: offsetX + x,
+          y: offsetY + y,
+          color: `rgba(${pixels[i]},${pixels[i+1]},${pixels[i+2]},0.95)`
+        });
+      }
+    }
+  }
+
+  return points;
+}
+
+/* Initial I LOVE YOU particle positions */
+
+function getTextPoints() {
+  const textCanvas = document.createElement('canvas');
+  const textCtx = textCanvas.getContext('2d');
+
+  textCanvas.width = Math.floor(stageWidth);
+  textCanvas.height = Math.floor(stageHeight);
+
+  const fontSize = Math.min(65, stageWidth * 0.15);
+
+  textCtx.font = `bold ${fontSize}px Arial`;
+  textCtx.textAlign = 'center';
+  textCtx.textBaseline = 'middle';
+  textCtx.fillStyle = 'white';
+
+  textCtx.fillText(
+    'I LOVE YOU',
+    stageWidth / 2,
+    stageHeight / 2
+  );
+
+  const data = textCtx.getImageData(
+    0, 0, textCanvas.width, textCanvas.height
+  ).data;
+
+  const points = [];
+
+  for (let y = 0; y < textCanvas.height; y += 5) {
+    for (let x = 0; x < textCanvas.width; x += 5) {
+      const index = (y * textCanvas.width + x) * 4;
+
+      if (data[index + 3] > 100) {
+        points.push({ x, y });
+      }
+    }
+  }
+
+  return points;
+}
+
+/* Create particles */
+
+function createParticles() {
+  const photoPoints = getPhotoPoints();
+  const textPoints = getTextPoints();
+
+  particles = photoPoints.map((point, index) => {
+    const start = textPoints[index % textPoints.length];
+
+    return {
+      x: start.x + (Math.random() - .5) * 35,
+      y: start.y + (Math.random() - .5) * 35,
+      startX: start.x,
+      startY: start.y,
+      targetX: point.x,
+      targetY: point.y,
+      color: point.color,
+      size: 1.5 + Math.random() * 1.2,
+      phase: Math.random() * Math.PI * 2,
+      depth: Math.random() * 1.5
+    };
+  });
+}
+
+/* Animate particles */
+
+function drawParticles(progress) {
+  ctx.clearRect(0, 0, stageWidth, stageHeight);
+
+  const eased = 1 - Math.pow(1 - progress, 3);
+
+  particles.forEach(p => {
+    const drift = (1 - eased) * 12;
+
+    const x = p.startX + (p.targetX - p.startX) * eased
+      + Math.sin(p.phase + progress * 8) * drift;
+
+    const y = p.startY + (p.targetY - p.startY) * eased
+      + Math.cos(p.phase + progress * 8) * drift;
+
+    const pulse = 0.75 + Math.sin(p.phase + performance.now() / 300) * 0.25;
+
+    ctx.beginPath();
+    ctx.fillStyle = progress > .7
+      ? p.color
+      : `rgba(255,${90 + Math.floor(pulse * 90)},190,0.95)`;
+
+    ctx.shadowBlur = progress > .7 ? 4 : 12;
+    ctx.shadowColor = '#ff5ca8';
+
+    ctx.arc(
+      x,
+      y,
+      p.size * pulse,
+      0,
+      Math.PI * 2
     );
 
-    const w = portraitImage.width * scale;
-    const h = portraitImage.height * scale;
+    ctx.fill();
+  });
 
-    octx.drawImage(
-        portraitImage,
-        (size - w) / 2,
-        (size - h) / 2,
-        w,
-        h
-    );
+  ctx.shadowBlur = 0;
+}
 
-    const pixels = octx.getImageData(
-        0, 0, size, size
-    ).data;
+/* Main animation sequence */
 
-    particles = [];
+function beginCinema() {
+  if (animationFrame) {
+    cancelAnimationFrame(animationFrame);
+    animationFrame = null;
+  }
 
-    for (let y = 0; y < size; y += 3) {
+  cinemaStarted = true;
+  resizeCanvas();
 
-        for (let x = 0; x < size; x += 3) {
+  canvas.classList.remove('fade-out');
+  portrait.classList.remove('revealed');
+  forever.classList.remove('show');
+  replay.style.display = 'none';
 
-            const index = (y * size + x) * 4;
-            const alpha = pixels[index + 3];
+  portrait.style.opacity = '0';
+  message.textContent = 'I Love You... ❤️';
 
-            if (alpha > 80) {
+  if (!photo.complete || !photo.naturalWidth) {
+    message.textContent =
+      'Photo load nahi hui. Check karo: aadarshni-wordart.png';
+    return;
+  }
 
-                const red = pixels[index];
-                const green = pixels[index + 1];
-                const blue = pixels[index + 2];
+  createParticles();
 
-                particles.push({
+  animationStart = performance.now();
 
-                    x: x - size / 2,
-                    y: y - size / 2,
-                    z: Math.random() * 65 - 32,
+  function animate(now) {
+    const elapsed = (now - animationStart) / 1000;
 
-                    size: Math.random() * 1.8 + 1,
+    /*
+      0–1 sec: I LOVE YOU particles
+      1–4 sec: particles form portrait
+      4–6 sec: portrait settles
+      6 sec onward: clear photo reveal
+    */
 
-                    color: `rgba(${red},${green},${blue},0.95)`,
+    if (elapsed < 1) {
+      drawParticles(0);
+      message.textContent = 'I LOVE YOU ❤️';
+    }
+    else if (elapsed < 4.5) {
+      drawParticles((elapsed - 1) / 3.5);
+      message.textContent = 'Every little particle is made with love...';
+    }
+    else if (elapsed < 6) {
+      drawParticles(1);
+      message.textContent = 'This is how beautiful you are to me...';
+    }
+    else if (elapsed < 8) {
+      drawParticles(1);
+      portrait.classList.add('revealed');
+      canvas.classList.add('fade-out');
+      message.textContent = 'My favourite person. My Aadarshni. ❤️';
+    }
+    else {
+      ctx.clearRect(0, 0, stageWidth, stageHeight);
+      canvas.classList.add('fade-out');
+      portrait.classList.add('revealed');
+      forever.classList.add('show');
+      message.textContent = 'You are my forever favourite.';
 
-                    phase: Math.random() * Math.PI * 2
-
-                });
-
-            }
-
-        }
-
+      replay.style.display = 'inline-block';
+      return;
     }
 
-    portraitReady = true;
+    animationFrame = requestAnimationFrame(animate);
+  }
+
+  animationFrame = requestAnimationFrame(animate);
 }
 
-portraitImage.onload = () => {
-    resizePortrait();
-    createPortrait();
+/* Load image before animation */
+
+photo.onload = function() {
+  resizeCanvas();
 };
 
-portraitImage.onerror = () => {
-    console.error(
-        "Portrait image not found. Upload aadarshni-wordart.png"
-    );
+photo.onerror = function() {
+  message.textContent =
+    'Image not found. Upload aadarshni-wordart.png in the same folder as index.html.';
 };
 
-window.addEventListener("resize", resizePortrait);
-
-
-/* MOUSE 3D MOVEMENT */
-
-canvas.addEventListener("mousemove", (e) => {
-
-    const rect = canvas.getBoundingClientRect();
-
-    mouseX = (e.clientX - rect.left) / rect.width - 0.5;
-    mouseY = (e.clientY - rect.top) / rect.height - 0.5;
-
-});
-
-canvas.addEventListener("mouseleave", () => {
-
-    mouseX = 0;
-    mouseY = 0;
-
-});
-
-
-/* TOUCH MOVEMENT FOR MOBILE */
-
-canvas.addEventListener("touchmove", (e) => {
-
-    const rect = canvas.getBoundingClientRect();
-    const touch = e.touches[0];
-
-    mouseX = (touch.clientX - rect.left) / rect.width - 0.5;
-    mouseY = (touch.clientY - rect.top) / rect.height - 0.5;
-
-}, { passive: true });
-
-canvas.addEventListener("touchend", () => {
-    mouseX = 0;
-    mouseY = 0;
-});
-
-
-/* PARTICLE ANIMATION */
-
-function animatePortrait(time) {
-
-    requestAnimationFrame(animatePortrait);
-
-    if (!portraitReady) return;
-
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-
-    const width = canvas.width / dpr;
-    const height = canvas.height / dpr;
-
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-    ctx.clearRect(0, 0, width, height);
-
-    rotationY += (mouseX * 0.55 - rotationY) * 0.04;
-    rotationX += (-mouseY * 0.4 - rotationX) * 0.04;
-
-    const centerX = width / 2;
-    const centerY = height / 2;
-
-    const scale = Math.min(width, height) / 330;
-
-    for (const p of particles) {
-
-        const float = Math.sin(
-            time * 0.0015 + p.phase
-        ) * 2;
-
-        const x = p.x;
-        const y = p.y + float;
-        const z = p.z;
-
-        const rotatedX =
-            x * Math.cos(rotationY) -
-            z * Math.sin(rotationY);
-
-        const rotatedZ =
-            x * Math.sin(rotationY) +
-            z * Math.cos(rotationY);
-
-        const finalY =
-            y * Math.cos(rotationX) -
-            rotatedZ * Math.sin(rotationX);
-
-        const depth = 400 / (400 + rotatedZ);
-
-        const px = centerX + rotatedX * scale * depth;
-        const py = centerY + finalY * scale * depth;
-
-        const particleSize = p.size * depth * scale;
-
-        ctx.beginPath();
-
-        ctx.arc(
-            px,
-            py,
-            Math.max(0.5, particleSize),
-            0,
-            Math.PI * 2
-        );
-
-        ctx.fillStyle = p.color;
-        ctx.shadowBlur = 7;
-        ctx.shadowColor = "#ff69b4";
-
-        ctx.fill();
-
-    }
-
-    ctx.shadowBlur = 0;
-
-}
-
-requestAnimationFrame(animatePortrait);
+window.addEventListener('load', resizeCanvas);
 
 </script>
 
