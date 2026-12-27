@@ -6,239 +6,378 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Aadarshni ❤️</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-  min-height: 100vh;
-  background: radial-gradient(circle at top, #50102e, #10000e 70%);
-  color: white;
-  font-family: Georgia, serif;
-  text-align: center;
-  overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #19051f, #551044, #a51d67);
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 20%, #ff4fa322, transparent 35%),
+      radial-gradient(circle at 80% 70%, #ffb6d922, transparent 35%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
 }
 
 .container {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 25px;
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
 }
 
-.heart {
-  font-size: 55px;
-  animation: heartbeat 1.2s infinite;
+.small-title {
+    color: #ffc3df;
+    letter-spacing: 5px;
+    font-size: 12px;
+    text-transform: uppercase;
 }
 
 h1 {
-  color: #ff8ac5;
-  font-size: clamp(35px, 8vw, 65px);
-  margin: 20px 0;
-  text-shadow: 0 0 25px #ff168c;
+    font-size: clamp(42px, 8vw, 75px);
+    margin: 20px 0;
+    font-family: 'Great Vibes', cursive;
+    color: #ffb5d6;
+    text-shadow: 0 0 25px #ff4f9b;
+}
+
+h2 {
+    font-size: clamp(30px, 6vw, 48px);
+    font-family: 'Great Vibes', cursive;
+    color: #ffc3df;
+    margin-bottom: 20px;
 }
 
 p {
-  font-size: 18px;
-  line-height: 1.8;
-  color: #ffd5e9;
-  max-width: 500px;
+    color: #ffe3ef;
+    line-height: 1.9;
 }
 
-button {
-  margin-top: 30px;
-  padding: 15px 32px;
-  border: 1px solid #ff8ac5;
-  border-radius: 40px;
-  background: linear-gradient(45deg, #ff267f, #a50062);
-  color: white;
-  font-size: 17px;
-  cursor: pointer;
-  box-shadow: 0 0 25px #ff267f;
+.btn {
+    display: inline-block;
+    border: none;
+    padding: 15px 30px;
+    margin: 25px 8px 0;
+    border-radius: 40px;
+    color: white;
+    background: linear-gradient(90deg, #ff398b, #b72cff);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 25px #ff398b66;
+    transition: .3s;
 }
 
-button:hover {
-  transform: scale(1.08);
+.btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 0 35px #ff398b;
 }
 
-#surprise {
-  display: none;
-  margin-top: 30px;
-  animation: appear 1.5s ease;
-}
-
-#surprise h2 {
-  color: #ff9bcf;
-  margin-bottom: 15px;
-}
-
-@keyframes heartbeat {
-  50% { transform: scale(1.2); }
-}
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.floating {
-  position: fixed;
-  bottom: -30px;
-  animation: floatUp 7s linear infinite;
-  pointer-events: none;
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff80b7;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 10;
 }
 
 @keyframes floatUp {
-  to {
-    transform: translateY(-110vh) rotate(360deg);
-    opacity: 0;
-  }
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
 }
-  
-.portrait {
-  width: min(90%, 420px);
-  margin: 35px auto;
-  border-radius: 25px;
-  border: 2px solid #ff75ba;
-  box-shadow: 0 0 30px #ff168c;
-  animation: glow 3s infinite alternate;
+
+.glow {
+    animation: glow 2s infinite alternate;
 }
 
 @keyframes glow {
-  from { box-shadow: 0 0 15px #ff168c; }
-  to { box-shadow: 0 0 40px #ff75ba; }
+    from { text-shadow: 0 0 10px #ff5caa; }
+    to { text-shadow: 0 0 35px #ff8dc5, 0 0 60px #ff4b9c; }
 }
 
-.love-letter {
-  max-width: 420px;
-  margin: 45px auto;
-  padding: 30px 22px;
-  background: linear-gradient(145deg,#fff0f7,#ffd1e8);
-  color: #9c1458;
-  border-radius: 20px;
-  box-shadow: 0 15px 45px #ff168c55;
-  transform-style: preserve-3d;
-  transition: transform 0.7s;
+.photo-frame {
+    width: min(310px, 85vw);
+    padding: 10px;
+    margin: 35px auto;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #ffb3d7, #a62cff, #ff4b9c);
+    box-shadow: 0 0 40px #ff4b9c66;
+    animation: photoFloat 4s ease-in-out infinite;
 }
 
-.love-letter:hover {
-  transform: rotateY(5deg) rotateX(5deg) translateY(-8px);
+.photo-frame img {
+    display: block;
+    width: 100%;
+    border-radius: 18px;
+    object-fit: cover;
 }
 
-.love-letter h2 {
-  margin-bottom: 18px;
+@keyframes photoFloat {
+    50% { transform: translateY(-12px); }
 }
 
-.love-letter p {
-  color: #8b2455;
-  font-size: 17px;
+.card {
+    background: #ffffff12;
+    border: 1px solid #ffffff30;
+    border-radius: 25px;
+    padding: 35px 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 50px #00000025;
 }
 
-#letterText {
-  display: none;
-  margin-top: 20px;
-  animation: appear 1.5s ease;
+.hidden {
+    display: none;
 }
 
-.letter-btn {
-  background: #d92378;
-  color: white;
-  border: none;
+#letter {
+    margin-top: 25px;
+    text-align: left;
+    animation: appear 1s ease;
 }
 
+#letter p {
+    margin: 12px 0;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#finalSurprise {
+    display: none;
+    animation: appear 1.2s ease;
+}
+
+.big-heart {
+    font-size: 100px;
+    display: inline-block;
+    animation: heartbeat 1s infinite;
+    filter: drop-shadow(0 0 25px #ff4b9c);
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.18); }
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #ffc3df;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    section {
+        padding: 65px 18px;
+    }
+    .card {
+        padding: 28px 18px;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<div class="container">
-  <div class="heart">❤️</div>
+<!-- WELCOME SECTION -->
+<section id="home">
+    <div class="container">
+        <div class="small-title">A little world made for you</div>
+        <h1 class="glow">Hey Aadarshni ❤️</h1>
 
-  <h1>Hey Aadarshni!</h1>
+        <p>
+            I made something special for you.<br>
+            Every little part of this page carries a little love.
+        </p>
 
-  <p>
-    Someone special has created a little world
-    just for you. Because you deserve something
-    as beautiful as your smile. ✨
-  </p>
+        <button class="btn" onclick="goTo('memories')">
+            Open Your Surprise 💝
+        </button>
+    </div>
+</section>
 
-  <button onclick="showSurprise()">
-    Open Your Surprise 💌
-  </button>
+<!-- PHOTO SECTION -->
+<section id="memories">
+    <div class="container">
+        <div class="small-title">My favourite person</div>
+        <h2>You Are Special ✨</h2>
 
-  <div id="surprise">
-    <h2>You Are Special! ❤️</h2>
-    <p>
-      Aadarshni, you are beautiful,
-      precious and one of a kind.
-      Never forget how special you are. 🥰
-    </p>
-    <h1>Forever Special 💗</h1>
-  </div>
-  
-<h2>My Beautiful Aadarshni ❤️</h2>
+        <div class="photo-frame">
+            <img src="aadarshni-wordart.png"
+                 alt="A special picture for Aadarshni"
+                 onerror="this.style.display='none';">
+        </div>
 
-<img
-  src="aadarshni-wordart.png"
-  class="portrait"
-  alt="A beautiful portrait of Aadarshni"
->
+        <p>
+            Some people make ordinary moments beautiful.<br>
+            You are one of those people, Aadarshni. ❤️
+        </p>
 
-<p>
-  Every little word reminds me how special you are. ❤️
-</p>
+        <button class="btn" onclick="goTo('letterSection')">
+            Read My Letter 💌
+        </button>
+    </div>
+</section>
 
-<div class="love-letter">
-  <div style="font-size:45px">💌</div>
-  <h2>A Letter For You</h2>
-  <p>Someone has written something special...</p>
+<!-- LOVE LETTER SECTION -->
+<section id="letterSection">
+    <div class="container">
+        <div class="small-title">From my heart to yours</div>
+        <h2>A Letter For You 💗</h2>
 
-  <button class="letter-btn" onclick="openLetter()">
-    Open My Letter ❤️
-  </button>
+        <div class="card">
+            <p>
+                I have something to tell you, something that
+                words can never fully explain.
+            </p>
 
-  <div id="letterText">
-    <h2>Dear Aadarshni,</h2>
-    <p>
-      You are not just a beautiful person,
-      you are a beautiful feeling.
-      Your smile makes everything better.
-      I hope you always stay happy.
-      You deserve all the love in this world. ❤️
-    </p>
-    <h2>With Love ❤️</h2>
-  </div>
-</div>
+            <button class="btn" onclick="openLetter()">
+                Open My Letter 💌
+            </button>
 
-</div>
+            <div id="letter" class="hidden">
+                <p>Dear Aadarshni, ❤️</p>
+
+                <p>
+                    I don't know how to explain it perfectly,
+                    but you make my world a little brighter.
+                </p>
+
+                <p>
+                    Your smile, your presence and the little
+                    things about you make you so special.
+                </p>
+
+                <p>
+                    I may not always have the perfect words,
+                    but I hope you always know how much
+                    you mean to me.
+                </p>
+
+                <p>
+                    If I could make one wish, it would be to
+                    see you smiling every single day.
+                </p>
+
+                <p>With lots of love, ❤️</p>
+                <p><strong>Someone who cares about you.</strong></p>
+            </div>
+        </div>
+
+        <button class="btn" onclick="goTo('surpriseSection')">
+            One Last Surprise 🎁
+        </button>
+    </div>
+</section>
+
+<!-- FINAL SURPRISE SECTION -->
+<section id="surpriseSection">
+    <div class="container">
+        <div class="small-title">Just for you</div>
+        <h2>One More Thing...</h2>
+
+        <div class="card">
+            <p>
+                There is something I want you to remember.
+            </p>
+
+            <button class="btn" onclick="showFinalSurprise()">
+                Tap For A Surprise ❤️
+            </button>
+
+            <div id="finalSurprise">
+                <div class="big-heart">❤️</div>
+
+                <h1 class="glow">Aadarshni</h1>
+
+                <p>
+                    You are one of a kind.<br>
+                    Never stop smiling, never stop shining.<br>
+                    You deserve all the happiness in the world.
+                </p>
+
+                <h2 style="margin-top:25px;">
+                    You Are Truly Special! 💖
+                </h2>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    Made with ❤️ just for Aadarshni
+</footer>
 
 <script>
-function showSurprise() {
-  document.getElementById("surprise").style.display = "block";
+function goTo(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function openLetter() {
+    const letter = document.getElementById("letter");
+    letter.classList.remove("hidden");
+}
+
+function showFinalSurprise() {
+    const surprise = document.getElementById("finalSurprise");
+    surprise.style.display = "block";
+
+    for (let i = 0; i < 25; i++) {
+        setTimeout(createHeart, i * 100);
+    }
 }
 
 function createHeart() {
-  const heart = document.createElement("div");
-  heart.className = "floating";
-  heart.innerHTML = "❤️";
-  heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = (15 + Math.random() * 25) + "px";
-  document.body.appendChild(heart);
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["❤️", "💕", "💗", "💖", "💘"][
+        Math.floor(Math.random() * 5)
+    ];
 
-  setTimeout(() => heart.remove(), 7000);
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 9000);
 }
 
-setInterval(createHeart, 700);
-  
-function openLetter() {
-  document.getElementById("letterText").style.display = "block";
-}
-
+setInterval(createHeart, 650);
 </script>
 
 </body>
